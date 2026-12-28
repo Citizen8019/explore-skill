@@ -1,0 +1,14 @@
+{
+  "name": "Citizen8019",
+  "description": "Agent skills by Citizen8019.",
+  "owner": {
+    "name": "Citizen8019"
+  },
+  "plugins": [
+    {
+      "name": "explore-skill",
+      "source": "./",
+      "description": "Checks a consequential design, build or purchase choice for a better answer before you commit to the first one."
+    }
+  ]
+}

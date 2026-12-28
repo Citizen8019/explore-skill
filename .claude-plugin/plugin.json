@@ -1,0 +1,11 @@
+{
+  "name": "explore-skill",
+  "version": "1.0.0",
+  "description": "Adds the explore skill: checks a consequential design, build or purchase choice for a better answer before you commit to the first one.",
+  "author": {
+    "name": "Citizen8019"
+  },
+  "repository": "https://github.com/Citizen8019/explore-skill",
+  "license": "MIT",
+  "keywords": ["agent-skills", "decision-making", "design", "research", "second-opinion"]
+}
